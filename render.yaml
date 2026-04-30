@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: private-xhttp-relay
+    runtime: docker
+    plan: free
+    envVars:
+      - key: TARGET_ORIGIN
+        value: https://xray.example.com:2096
+      - key: RELAY_PATH
+        value: /yourpath

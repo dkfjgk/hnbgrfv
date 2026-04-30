@@ -1,0 +1,13 @@
+{
+  "name": "private-xhttp-relay-render",
+  "version": "1.0.0",
+  "description": "Minimal XHTTP relay for Render Web Service",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
